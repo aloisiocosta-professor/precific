@@ -5,6 +5,12 @@ Aplicativo estático derivado de `precificacao_3d_brasil_teresina_2026.xlsx`. Se
 ## Executar e testar
 Abra `index.html` no navegador ou use `python -m http.server 8000`. Execute `node --test motor.test.js` para testar o motor. Os dados ficam no navegador.
 
+## Primeira conferência
+
+Use Node.js 24 para reproduzir a versão do CI. Sem alterar a configuração demonstrativa, abra **Produto**: a saída de referência do conjunto de teste é R$ 58,56 por unidade e R$ 117,12 para o pedido. Rode `node --test motor.test.js` antes de mexer nas fórmulas. É um controle de regressão com dados de exemplo, sem validade fiscal.
+
+Onde alterar: [tela](index.html), [interface e armazenamento local](app.js), [motor de cálculo](motor.js), [dados de exemplo](dados.js) e [testes](motor.test.js). Salve explicitamente a configuração para mantê-la no navegador. Outro navegador ou endereço tem armazenamento separado. O CSV é baixado como `orcamento-3d.csv`.
+
 ## Publicação
 Repositório: https://github.com/aloisiocosta-professor/precific. Em Settings > Pages > Build and deployment > Source, selecione GitHub Actions. O workflow Testar e publicar testa e publica na branch main.
 
